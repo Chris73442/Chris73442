@@ -177,5 +177,5 @@ buy house.
 
 # 📬 Contact
 
-- 📧 Email: [chris.sunjoto@gmail.com](mailto:christophersunjoto@gmail.com)
+- 📧 Email: [christophersunjoto@gmail.com](mailto:christophersunjoto@gmail.com)
 - 🎮 itch.io: [MainGame7749](https://maingame7749.itch.io/)

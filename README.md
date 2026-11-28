@@ -45,7 +45,7 @@ the role in the game.
 
 <h3>Hollow Reach(WIP)</h3>
 
-<img src="YOUR_KAROSHI_SCREENSHOT_URL" width="100%">
+<img src="./Assets/hollow-reach.gif" width="100%">
 
 <p><b>Psychological Horror · Narrative · 2D</b></p>
 
@@ -171,10 +171,11 @@ buy house.
 - Game Architecture
 - 3D Programming
 - 2D Programming
-
+- Japanese Languange
+  
 ---
 
 # 📬 Contact
 
-- 📧 Email: [chris.sunjoto@gmail.com](mailto:chris.sunjoto@gmail.com)
+- 📧 Email: [christophersunjoto@gmail.com](mailto:christophersunjoto@gmail.com)
 - 🎮 itch.io: [MainGame7749](https://maingame7749.itch.io/)

@@ -61,11 +61,11 @@ in space and you should go to the coordinates showed in map
 </p>
 
 <p>
-<a href="YOUR_KAROSHI_DOCUMENTATION_LINK">
+<a href="-">
 <img src="https://img.shields.io/badge/📖%20DOCUMENTATION-555555?style=for-the-badge">
 </a>
 <br><br>
-<a href="YOUR_KAROSHI_ITCH_LINK">
+<a href="-">
 <img src="https://img.shields.io/badge/🎮%20itch.io-FA2851?style=for-the-badge">
 </a>
 </p>

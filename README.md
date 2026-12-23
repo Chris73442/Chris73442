@@ -114,7 +114,7 @@ their hunger.
 
 <img src="./Assets/house-seeker.gif" width="100%">
 
-<p><b>3D · Game</b></p>
+<p><b>2D · Game</b></p>
 
 <p>
 A 2D game where you should enough collect coins to

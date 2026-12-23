@@ -51,7 +51,7 @@ the role in the game.
 
 <p>
 A 2D narrative psychological horror game that you were
-in submarine and you should go to the coordinates showed in map
+in space and you should go to the coordinates showed in map
 </p>
 
 <p><b>Unity · C#</b></p>

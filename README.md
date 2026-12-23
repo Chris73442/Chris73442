@@ -1,4 +1,3 @@
-
 # 🎮 Game Programmer
 
 Hi! I'm a BINUS Undergraduate **Game Programmer** focused on developing games with **Unity and C#**.
@@ -43,38 +42,6 @@ A 2D RPG simulator where players must defeat enemies by using their character's 
 
 <td width="50%" valign="top">
 
-<h3>Hunger Run</h3>
-
-<img src="./Assets/hunger-run.gif" width="100%">
-
-<p><b>Endless Runner · 3D · Arcade</b></p>
-
-<p>
-A 3D endless runner developed with Unity where the player must collect food while avoiding obstacles and managing their hunger.
-</p>
-
-<p><b>Unity · C#</b></p>
-
-<p>
-<b>Role:</b> Game Programmer, Designer
-</p>
-
-<p>
-<a href="https://github.com/Chris73442/Hunger-Run">
-<img src="https://img.shields.io/badge/📖%20DOCUMENTATION-555555?style=for-the-badge">
-</a>
-<br><br>
-<a href="https://maingame7749.itch.io/hunger-run">
-<img src="https://img.shields.io/badge/🎮%20itch.io-FA2851?style=for-the-badge">
-</a>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
 <h3>House Seeker</h3>
 
 <img src="./Assets/house-seeker.gif" width="100%">
@@ -97,6 +64,38 @@ A 2D platformer game where players must collect enough coins to buy a house.
 </a>
 <br><br>
 <a href="https://maingame7749.itch.io/house-seeker">
+<img src="https://img.shields.io/badge/🎮%20itch.io-FA2851?style=for-the-badge">
+</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>Hunger Run</h3>
+
+<img src="./Assets/hunger-run.gif" width="100%">
+
+<p><b>Endless Runner · 3D · Arcade</b></p>
+
+<p>
+A 3D endless runner developed with Unity where the player must collect food while avoiding obstacles and managing their hunger.
+</p>
+
+<p><b>Unity · C#</b></p>
+
+<p>
+<b>Role:</b> Game Programmer, Designer
+</p>
+
+<p>
+<a href="https://github.com/Chris73442/Hunger-Run">
+<img src="https://img.shields.io/badge/📖%20DOCUMENTATION-555555?style=for-the-badge">
+</a>
+<br><br>
+<a href="https://maingame7749.itch.io/hunger-run">
 <img src="https://img.shields.io/badge/🎮%20itch.io-FA2851?style=for-the-badge">
 </a>
 </p>
@@ -172,3 +171,4 @@ A 2D narrative psychological horror game set in space. Players must navigate thr
 
 - 📧 Email: [christophersunjoto@gmail.com](mailto:christophersunjoto@gmail.com)
 - 🎮 itch.io: [MainGame7749](https://maingame7749.itch.io/)
+

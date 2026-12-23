@@ -93,7 +93,7 @@ their hunger.
 <p><b>Unity · C#</b></p>
 
 <p>
-<b>Role:</b> Game Programmer
+<b>Role:</b> Game Programmer, Designer
 </p>
 
 <p>
@@ -124,7 +124,7 @@ buy house.
 <p><b>Unity · C#</b></p>
 
 <p>
-<b>Role:</b> Game Programmer
+<b>Role:</b> Game Programmer, Designer
 </p>
 
 <p>

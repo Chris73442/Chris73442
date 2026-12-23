@@ -1,3 +1,4 @@
+
 # 🎮 Game Programmer
 
 Hi! I'm a BINUS Undergraduate **Game Programmer** focused on developing games with **Unity and C#**.
@@ -10,7 +11,6 @@ I enjoy building gameplay systems, player mechanics, UI systems, and interactive
 
 <table>
 <tr>
-
 <td width="50%" valign="top">
 
 <h3>RPG Simulator</h3>
@@ -20,13 +20,13 @@ I enjoy building gameplay systems, player mechanics, UI systems, and interactive
 <p><b>Boardgame · Cozy · 2D</b></p>
 
 <p>
-A 2D game simulator rpg where player should defeat the enemy using
-the role in the game. 
+A 2D RPG simulator where players must defeat enemies by using their character's abilities and roles in the game.
+</p>
 
 <p><b>Unity · C#</b></p>
 
 <p>
-<b>Role:</b> Programmer, Designer<br>
+<b>Role:</b> Programmer, Designer
 </p>
 
 <p>
@@ -50,9 +50,7 @@ the role in the game.
 <p><b>Endless Runner · 3D · Arcade</b></p>
 
 <p>
-A 3D endless runner developed with Unity where the player
-must collect food while avoiding obstacles and managing
-their hunger.
+A 3D endless runner developed with Unity where the player must collect food while avoiding obstacles and managing their hunger.
 </p>
 
 <p><b>Unity · C#</b></p>
@@ -72,7 +70,9 @@ their hunger.
 </p>
 
 </td>
+</tr>
 
+<tr>
 <td width="50%" valign="top">
 
 <h3>House Seeker</h3>
@@ -82,8 +82,7 @@ their hunger.
 <p><b>2D · Game</b></p>
 
 <p>
-A 2D game where you should enough collect coins to
-buy house.
+A 2D platformer game where players must collect enough coins to buy a house.
 </p>
 
 <p><b>Unity · C#</b></p>
@@ -106,39 +105,33 @@ buy house.
 
 <td width="50%" valign="top">
 
-<h3>Hollow Reach(WIP)</h3>
+<h3>Hollow Reach (WIP)</h3>
 
 <img src="./Assets/hollow-reach.gif" width="100%">
 
 <p><b>Psychological Horror · Narrative · 2D</b></p>
 
 <p>
-A 2D narrative psychological horror game that you were
-in space and you should go to the coordinates showed in map
+A 2D narrative psychological horror game set in space. Players must navigate through the environment and reach the coordinates displayed on the map.
 </p>
 
 <p><b>Unity · C#</b></p>
 
 <p>
-<b>Role:</b> Programmer<br>
+<b>Role:</b> Programmer
 </p>
 
 <p>
-<a href="-">
+<a href="#">
 <img src="https://img.shields.io/badge/📖%20DOCUMENTATION-555555?style=for-the-badge">
 </a>
 <br><br>
-<a href="-">
+<a href="#">
 <img src="https://img.shields.io/badge/🎮%20itch.io-FA2851?style=for-the-badge">
 </a>
 </p>
 
 </td>
-
-</tr>
-
-<tr>
-
 </tr>
 </table>
 
@@ -159,7 +152,7 @@ in space and you should go to the coordinates showed in map
 - Git & GitHub
 - GitHub Desktop
 - Blender
-- DaVinci
+- DaVinci Resolve
 - Adobe Premiere Pro
 
 ---
@@ -171,8 +164,8 @@ in space and you should go to the coordinates showed in map
 - Game Architecture
 - 3D Programming
 - 2D Programming
-- Japanese Languange
-  
+- Japanese Language
+
 ---
 
 # 📬 Contact
